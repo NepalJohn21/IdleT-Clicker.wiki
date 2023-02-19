@@ -1,1 +1,1 @@
-[GitBook (DOCS)](https://nepaljohn21-docs.gitbook.io/idlet-clicker/blogger/post-an-comment)
+[GitBook (DOCS)](https://nepaljohn21-docs.gitbook.io/idlet-clicker/)
